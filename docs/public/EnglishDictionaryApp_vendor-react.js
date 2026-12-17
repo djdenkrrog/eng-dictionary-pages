@@ -1,4 +1,4 @@
-/*! EnglishDictionaryApp master (20240227.0002); build: #1.0.0 */
+/*! EnglishDictionaryApp master (20261217.0949); build: #1.0.0 */
 "use strict";(self.webpackChunkeng_dictionary=self.webpackChunkeng_dictionary||[]).push([[56],{1648:(e,n,t)=>{
 /**
  * @license React

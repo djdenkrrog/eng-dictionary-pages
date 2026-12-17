@@ -2933,6 +2933,60 @@
       "id": "89f30e5f-fe17-4ce7-8090-a07bc2b9bf01",
       "createdAt": "2/23/2024, 8:02:43 AM",
       "updatedAt": "2/23/2024, 8:02:43 AM"
+    },
+    {
+      "eng": "instead",
+      "ru": "вместо",
+      "engExample": "Please do this work instead for me.",
+      "ruExample": "Пожалуйста, сделай эту работу вместо меня.",
+      "id": "a7fc0c85-2035-470a-ac00-5732c7fd94a4",
+      "createdAt": "2/27/2024, 7:46:13 AM",
+      "updatedAt": "2/27/2024, 7:46:13 AM"
+    },
+    {
+      "eng": "curiosity",
+      "ru": "любопытство",
+      "engExample": "The he looked at the me with curiosity",
+      "ruExample": "Он посмотрел на меня с любопытством",
+      "id": "148c5fa0-daef-4a2a-8445-c60fc0d73f67",
+      "createdAt": "2/27/2024, 7:52:48 AM",
+      "updatedAt": "2/27/2024, 7:52:48 AM"
+    },
+    {
+      "eng": "nod",
+      "ru": "кивок, кивнуть",
+      "engExample": "The businessman nodded in agreement",
+      "ruExample": "Бизнесмен согласно кивнул.",
+      "id": "9c2fe8ed-85f9-4e62-83fb-8c37f6d9315c",
+      "createdAt": "2/27/2024, 7:54:25 AM",
+      "updatedAt": "2/27/2024, 7:54:25 AM"
+    },
+    {
+      "eng": "agreement",
+      "ru": "соглашение, согласие",
+      "engExample": "The businessman nodded in agreement",
+      "ruExample": "Бизнесмен согласно кивнул.",
+      "id": "fdbcd422-5483-4dbf-a428-cc982867e92c",
+      "createdAt": "2/27/2024, 7:55:53 AM",
+      "updatedAt": "2/27/2024, 7:55:53 AM"
+    },
+    {
+      "eng": "what for",
+      "ru": "зачем",
+      "engExample": "What for do I need this",
+      "ruExample": "Зачем мне это нужно",
+      "id": "783aee5c-2109-4192-901e-29bd07b3167e",
+      "createdAt": "2/27/2024, 7:58:28 AM",
+      "updatedAt": "2/27/2024, 7:58:28 AM"
+    },
+    {
+      "eng": "politely",
+      "ru": "вежливо",
+      "engExample": "He asked the very politely",
+      "ruExample": "Он очень вежливо спросил",
+      "id": "82e52baf-56ed-4d3c-b7a2-6199927e644d",
+      "createdAt": "2/27/2024, 8:00:08 AM",
+      "updatedAt": "2/27/2024, 8:00:08 AM"
     }
   ]
 }
